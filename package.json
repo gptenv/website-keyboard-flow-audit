@@ -1,0 +1,21 @@
+{
+  "name": "website-keyboard-flow-audit",
+  "private": true,
+  "type": "module",
+  "scripts": {},
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@x402/core": "2.30.0",
+    "@x402/evm": "2.30.0",
+    "@x402/extensions": "2.30.0",
+    "@x402/hono": "2.30.0",
+    "hono": "4.13.23",
+    "viem": "2.58.8",
+    "zod": "4.6.6"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  },
+  "version": "1.0.0",
+  "description": "Audit a supplied interactive-control sequence for unnamed controls, positive tab indexes, unreachable focus targets and duplicate role/name pairs; returns actionable findings without fetching a site."
+}

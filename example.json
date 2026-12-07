@@ -1,0 +1,71 @@
+{
+  "request": {
+    "controls": [
+      {
+        "id": "menu",
+        "role": "button",
+        "accessible_name": "Open menu",
+        "visible": true,
+        "disabled": false,
+        "tab_index": 0
+      },
+      {
+        "id": "search",
+        "role": "textbox",
+        "accessible_name": "",
+        "visible": true,
+        "disabled": false,
+        "tab_index": 0
+      },
+      {
+        "id": "save",
+        "role": "button",
+        "accessible_name": "Save",
+        "visible": false,
+        "disabled": false,
+        "tab_index": 0
+      },
+      {
+        "id": "help",
+        "role": "link",
+        "accessible_name": "Help",
+        "visible": true,
+        "disabled": false,
+        "tab_index": 5
+      }
+    ]
+  },
+  "result": {
+    "summary": {
+      "control_count": 4,
+      "keyboard_reachable_count": 3,
+      "unnamed_count": 1,
+      "positive_tab_index_count": 1,
+      "unreachable_count": 1,
+      "duplicate_name_group_count": 0
+    },
+    "findings": [
+      {
+        "control_id": "help",
+        "type": "positive_tab_index",
+        "detail": "Positive tabindex can create an unexpected focus order."
+      },
+      {
+        "control_id": "save",
+        "type": "not_keyboard_reachable",
+        "detail": "Control is hidden, disabled, or removed from sequential keyboard focus."
+      },
+      {
+        "control_id": "search",
+        "type": "missing_accessible_name",
+        "detail": "Interactive control has no accessible name."
+      }
+    ],
+    "focus_order": [
+      "help",
+      "menu",
+      "search"
+    ],
+    "duplicate_name_groups": []
+  }
+}
